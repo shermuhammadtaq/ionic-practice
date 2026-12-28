@@ -1,0 +1,99 @@
+/**
+ * Ionic theme — mapped onto the Harbor design tokens (src/theme/tokens.scss).
+ * This file only defines Ionic's own variables; app tokens stay in tokens.scss.
+ */
+
+/*
+ * Dark mode is intentionally off for now: the app theme is light-only.
+ * Enable a matching dark palette before turning this on.
+ *
+ * @import "@ionic/angular/css/palettes/dark.always.css";
+ * @import "@ionic/angular/css/palettes/dark.class.css";
+ * @import "@ionic/angular/css/palettes/dark.system.css";
+ */
+
+:root {
+  /* Global Ionic surfaces and type */
+  --ion-font-family: var(--font-sans);
+  --ion-background-color: var(--color-bg);
+  --ion-background-color-rgb: 237, 242, 242;
+  --ion-text-color: var(--color-ink);
+  --ion-text-color-rgb: 18, 38, 43;
+  --ion-border-color: var(--color-border);
+  --ion-toolbar-background: var(--color-surface);
+  --ion-toolbar-color: var(--color-ink);
+  --ion-item-background: var(--color-surface);
+  --ion-card-background: var(--color-surface);
+
+  /* Primary — harbor petrol */
+  --ion-color-primary: #0d5560;
+  --ion-color-primary-rgb: 13, 85, 96;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #0b4b55;
+  --ion-color-primary-tint: #2a6973;
+
+  /* Secondary — signal teal */
+  --ion-color-secondary: #1c6e8c;
+  --ion-color-secondary-rgb: 28, 110, 140;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #19617b;
+  --ion-color-secondary-tint: #377f9a;
+
+  /* Tertiary — loading-dock amber */
+  --ion-color-tertiary: #e9a400;
+  --ion-color-tertiary-rgb: 233, 164, 0;
+  --ion-color-tertiary-contrast: #2b1f00;
+  --ion-color-tertiary-contrast-rgb: 43, 31, 0;
+  --ion-color-tertiary-shade: #cd9000;
+  --ion-color-tertiary-tint: #ecaf1f;
+
+  /* Success */
+  --ion-color-success: #1e7a5a;
+  --ion-color-success-rgb: 30, 122, 90;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #1a6b4f;
+  --ion-color-success-tint: #398a6e;
+
+  /* Warning */
+  --ion-color-warning: #9a5b00;
+  --ion-color-warning-rgb: 154, 91, 0;
+  --ion-color-warning-contrast: #ffffff;
+  --ion-color-warning-contrast-rgb: 255, 255, 255;
+  --ion-color-warning-shade: #885000;
+  --ion-color-warning-tint: #a66f1f;
+
+  /* Danger */
+  --ion-color-danger: #b23a2e;
+  --ion-color-danger-rgb: 178, 58, 46;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #9d3329;
+  --ion-color-danger-tint: #bb5247;
+
+  /* Medium */
+  --ion-color-medium: #4f686e;
+  --ion-color-medium-rgb: 79, 104, 110;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #465c61;
+  --ion-color-medium-tint: #61787d;
+
+  /* Light */
+  --ion-color-light: #f6f9f9;
+  --ion-color-light-rgb: 246, 249, 249;
+  --ion-color-light-contrast: #12262b;
+  --ion-color-light-contrast-rgb: 18, 38, 43;
+  --ion-color-light-shade: #d8dbdb;
+  --ion-color-light-tint: #f7fafa;
+
+  /* Dark */
+  --ion-color-dark: #12262b;
+  --ion-color-dark-rgb: 18, 38, 43;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-contrast-rgb: 255, 255, 255;
+  --ion-color-dark-shade: #102226;
+  --ion-color-dark-tint: #2a3c40;
+}

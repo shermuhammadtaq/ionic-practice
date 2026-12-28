@@ -1,0 +1,181 @@
+/* ==========================================================================
+   Base elements — built on the tokens in tokens.scss.
+   ========================================================================== */
+
+html {
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-normal);
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+:where(h1, h2, h3, h4, h5, h6) {
+  margin: 0 0 var(--space-2);
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  text-wrap: balance;
+}
+
+:where(h1) {
+  font-size: var(--text-2xl);
+}
+
+:where(h2) {
+  font-size: var(--text-xl);
+}
+
+:where(h3) {
+  font-size: var(--text-lg);
+  line-height: var(--leading-snug);
+}
+
+:where(h4) {
+  font-size: var(--text-md);
+  line-height: var(--leading-snug);
+  font-weight: var(--weight-medium);
+}
+
+:where(h5) {
+  font-size: var(--text-base);
+  line-height: var(--leading-snug);
+  font-family: var(--font-sans);
+  letter-spacing: var(--tracking-normal);
+}
+
+:where(h6) {
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+  font-family: var(--font-sans);
+  letter-spacing: var(--tracking-normal);
+}
+
+:where(p) {
+  margin: 0 0 var(--space-3);
+  max-inline-size: var(--measure);
+  line-height: var(--leading-relaxed);
+}
+
+:where(small) {
+  font-size: var(--text-sm);
+  color: var(--color-ink-muted);
+}
+
+:where(strong, b) {
+  font-weight: var(--weight-semibold);
+}
+
+:where(a) {
+  color: var(--color-primary);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+:where(a:hover) {
+  color: var(--color-primary-hover);
+}
+
+:where(a:active) {
+  color: var(--color-primary-active);
+}
+
+:where(:focus-visible) {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+:where(hr) {
+  margin: var(--space-5) 0;
+  border: 0;
+  border-top: var(--border-default);
+}
+
+:where(ul, ol) {
+  margin: 0 0 var(--space-3);
+  padding-inline-start: 1.25em;
+}
+
+:where(code, kbd, samp) {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+}
+
+:where(code) {
+  padding: 0.125em 0.35em;
+  border: var(--border-default);
+  border-radius: var(--radius-xs);
+  background: var(--color-surface-recessed);
+}
+
+:where(pre) {
+  margin: 0 0 var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  overflow-x: auto;
+  border: var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-recessed);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+}
+
+:where(pre code) {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+/* Tabular data — the primary medium of a reporting product */
+:where(table) {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-base);
+  font-variant-numeric: tabular-nums;
+}
+
+:where(th, td) {
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  vertical-align: top;
+}
+
+:where(thead th) {
+  border-bottom: 1px solid var(--color-border-strong);
+  color: var(--color-ink-muted);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+}
+
+:where(tbody td) {
+  border-bottom: var(--border-subtle);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
